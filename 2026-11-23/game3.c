@@ -2,6 +2,7 @@
 #include "pg/pglib.h"
 #include "game3.h"
 
+BOARD board; // Variável global para armazenar o tabuleiro
 
 void mouse_click(MouseEvent me){
   if (me.type == MOUSE_BUTTON_EVENT && me.state==BUTTON_PRESSED){

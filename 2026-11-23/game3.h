@@ -23,8 +23,6 @@ typedef struct Cell{
 
 typedef CELL BOARD[N_ROWS][N_COLS];
 
-BOARD board; // Variável global para armazenar o tabuleiro
-
 void mouse_click(MouseEvent me);
 void board_init(BOARD board);
 void cell_draw(CELL cell);

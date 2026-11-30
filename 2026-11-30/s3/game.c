@@ -2,6 +2,7 @@
 #include <pg/pglib.h>
 #include "game.h"
 
+Button btn_new;
 MsgView view_counter;
 MsgView view_timer;
 MsgView view_footer;
@@ -11,7 +12,6 @@ int counter=123;
 void header_draw() {
 
   // Button new
-  Button btn_new;
   bt_create(&btn_new, BTN_NEW_X, BTN_NEW_Y, BTN_NEW_TEXT, c_orange);
   bt_draw(&btn_new, 1);
   bt_set_enable(&btn_new, true);
@@ -62,6 +62,7 @@ void screen_draw(){
 int main(){
   screen_draw();  // Mostra o ecrã inicial
 
+  Button botao = btn_new;
   return 0;
 }
 
